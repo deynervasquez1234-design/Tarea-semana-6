@@ -1,0 +1,7 @@
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\bin\Debug\Propuesto_1.exe.config
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\bin\Debug\Propuesto_1.exe
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\bin\Debug\Propuesto_1.pdb
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\obj\Debug\Propuesto_1.csproj.AssemblyReference.cache
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\obj\Debug\Propuesto_1.csproj.CoreCompileInputs.cache
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\obj\Debug\Propuesto_1.exe
+C:\Users\DEYNER\Desktop\C# semana 6\Propuesto_1\obj\Debug\Propuesto_1.pdb
